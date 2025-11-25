@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+yfinance
+feedparser
+matplotlib
+plotly
+scipy
+statsmodels
+scikit-learn
+requests
+beautifulsoup4
+lxml
+ta
+pyarrow
